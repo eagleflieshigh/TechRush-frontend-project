@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix Remix Remix TripNest",
+  "description": "Editorial Travel Journal \u0026 Itinerary Planner with Discover, Plan, and Active Trip views",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
